@@ -15,5 +15,6 @@ public class KillCilantro{ //cilantro 8 letters    parsley 7letters
       System.out.println(killCilantro("love cilantro"));
       System.out.println(killCilantro("cilantro put cilantro mix cilantro bake cilantro"));
       System.out.println(killCilantro("cilantrocilantrocilantrocilantro"));
+      System.out.println(killCilantro("cilantro cilantro cilantro cilantro"));
    }
 }
